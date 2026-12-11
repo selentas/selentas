@@ -1,4 +1,4 @@
-# Hi, I'm Selen! 👋
+# Hi, I'm Selen! 
 
 I'm studying **Data Science and Economics** at **Northeastern University** (graduating May 2028). I like turning messy, real-world data into clean pipelines, clear visuals, and recommendations people can act on.
 
